@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puranic Wiki</title>
+<style>
+body {
+    margin:0;
+    background:#101816;
+    color:white;
+    font-family:Georgia,serif;
+}
+header {
+    background:#080d0c;
+    padding:20px;
+    color:#e8c77d;
+    font-size:23px;
+    font-weight:bold;
+    border-bottom:2px solid #b58b43;
+}
+.banner {
+    padding:65px 15px;
+    text-align:center; background:linear-gradient(120deg,#253d30,#66502d,#18251d);
+}
+.banner h1 {color:#f3d99b;font-size:32px;}
+.container {padding:20px;}
+h2 {color:#e8c77d;}
+.grid {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+.card {
+    background:#202b27;
+    border:1px solid #80683e;
+    border-radius:10px;
+    text-align:center;
+    padding:25px 8px;
+}
+.card a {
+    color:#efd18b;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+}
+.card p {font-size:35px;margin:5px;}
+footer {
+    background:#080d0c;
+    text-align:center;
+    padding:25px;
+    color:#b5a88e;
+}
+</style>
+</head>
+<body>
+<header>✦ PURANIC WIKI</header>
+<div class="banner">
+    <h1>Puranic Encyclopedia</h1>
+    <p>Explore the Divine World</p>
+</div>
+<div class="container">
+    <h2>Explore Categories</h2>
+    <div class="grid">
+        <div class="card">
+            <p>☀️</p>
+            <a href="navagraha.html">
+                Navagraha</a>
+        </div>
+        <div class="card">
+            <p>🧭</p>
+            <a href="ashtadikpalaka.html">
+                Ashtadikpalaka</a>
+        </div>
+        <div class="card">
+            <p>📿</p>
+            <a href="prajapatis.html">
+                Prajapatis</a>
+        </div>
+        <div class="card">
+            <p>🏵️</p>
+            <a href="adityas.html">
+                Adityas</a>
+        </div>
+        <div class="card">
+            <p>🌼</p>
+            <a href="vasus.html">
+                Vasus</a>
+        </div>
+        <div class="card">
+            <p>🌊</p>
+            <a href="saptanadi.html">
+                Saptanadi</a>
+        </div>
+    </div>
+</div>
+<footer>Puranic Encyclopedia © 
+<span id="year"></span>
+</footer>
+<script> document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

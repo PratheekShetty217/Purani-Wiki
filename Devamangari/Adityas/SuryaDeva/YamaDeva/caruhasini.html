@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caruhasini Devi - Puranic Wiki</title>
+<style>
+body {
+    margin:0;
+    background:#101713;
+    color:#eee7d8;
+    font-family:Georgia,serif;
+}
+header {
+    background:#080d0b;
+    padding:18px;
+}
+header a {color:#e8cd91;text-decoration:none;}
+.banner {
+    padding: 22px 10px;
+    text-align: center;
+    background: linear-gradient(120deg,#253d30,#66502d);
+}
+.banner h1 {
+    color: #f3d99b;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+.banner p {
+    font-size: 16px;
+}
+.container {padding:20px;max-width:850px;margin:auto;}
+.profile,.section {
+    background:#202b25;
+    border:1px solid #665637;
+    border-radius:8px;
+    padding:18px;
+    margin-bottom:20px;
+}
+.portrait {
+    width:100%;
+    max-width:270px;
+    height:320px;
+    object-fit:cover;
+    display:block;
+    margin:auto;
+    border:2px solid #bd9853;
+}
+h2 {color:#f0d18b;}
+table {width:100%;border-collapse:collapse;margin-top:15px;}
+td {padding:10px;border:1px solid #665637;}
+td:first-child {color:#e9cb87;font-weight:bold;}
+.section p {line-height:1.8;}
+footer {
+    background:#080d0b;
+    padding:25px;
+    text-align:center;
+}
+table a {
+    color:#efd18b;
+    text-decoration:none;
+    font-size:17px;
+}
+.siblings-section {
+    background:#202b25;
+    border:1px solid #665637;
+    border-radius:8px;
+    padding:18px;
+    margin-bottom:20px;
+}
+.siblings-section h2 {
+    color:#f0d18b;
+    margin-bottom:18px;
+}
+.siblings-container {
+    display:flex;
+    gap:15px;
+    overflow-x:auto;
+    padding-bottom:12px;
+    scroll-behavior:smooth;
+}
+.sibling-card {
+    flex:0 0 135px;
+    background:#18231d;
+    border:1px solid #665637;
+    border-radius:8px;
+    padding:10px;
+    text-align:center;
+    text-decoration:none;
+    color:#efd18b;
+}
+.sibling-card img {
+    width:100%;
+    height:145px;
+    object-fit:cover;
+    border-radius:5px;
+    border:1px solid #bd9853;
+}
+.sibling-card h3 {
+    font-size:16px;
+    margin:10px 0 5px;
+}
+.siblings-container::-webkit-scrollbar {
+    height:6px;
+}
+.siblings-container::-webkit-scrollbar-thumb {
+    background:#a8894d;
+    border-radius:10px;
+}
+</style>
+</head>
+<body>
+<header>
+<a href="index.html">✦ PURANIC WIKI</a>
+</header>
+<div class="banner">
+<h1>Caruhasini Devi</h1>
+</div>
+<div class="container">
+<div class="profile">
+<img class="portrait" src="images/caruhasini.png">
+<h2
+style="text-align:center;margin-top:15px;">
+Caruhasini Devi 
+</h2>
+<table>
+<tr><td>Name</td><td>Caruhasini Devi</td></tr>
+<tr><td>Father</td><td>Raja Sudama</td></tr>
+<tr><td>Husband</td><td> 
+<a href="bhima.html">Raja Bhima</a>
+</td></tr>
+<tr><td>Children</td><td> 
+<a href="dama.html">Raja Dama</a>,
+<a href="damayanti.html">Damayanti Devi</a>,
+<a href="danta.html">Rajanuja Danta</a> and
+<a href="damana.html">Rajanuja Damana</a>
+</td></tr>
+</table>
+</div>
+<div class="siblings-section">
+    <h2>Siblings</h2>
+    <div class="siblings-container">
+        <a href="sushila.html" class="sibling-card">
+            <img src="images/sushila.png" alt="Sushila Devi">
+            <h3>Sushila Devi</h3>
+        </a>
+    </div>
+</div>
+<footer>Puranic Encyclopedia © 
+<span id="year"></span>
+</footer>
+<script> document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navagraha - Puranic Wiki</title>
+<style>
+body {
+    margin:0;
+    background:#101816;
+    color:white;
+    font-family:Georgia,serif;
+}
+header {
+    background:#080d0c;
+    padding:18px;
+}
+header a {
+    color:#e8c77d;
+    text-decoration:none;
+    font-size:20px;
+}
+.banner {
+    padding: 22px 10px;
+    text-align: center;
+    background: linear-gradient(120deg,#253d30,#66502d);
+}
+.banner h1 {
+    color: #f3d99b;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+.banner p {
+    font-size: 16px;
+}
+.container {padding:20px;}
+.grid {
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+}
+.card {
+    background:#202b27;
+    border:1px solid #80683e;
+    border-radius:8px;
+    padding:10px;
+    text-align:center;
+}
+.card img {
+    width:100%;
+    height:170px;
+    object-fit:cover;
+    border-radius:5px;
+}
+.card a {
+    color:#efd18b;
+    text-decoration:none;
+    font-size:17px;
+}
+.search {
+    display: flex;
+    gap: 8px;
+    margin: 20px auto;
+    max-width: 450px;
+}
+.search input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #80683e;
+    background: #202b27;
+    color: white;
+    font-size: 15px;
+}
+.search button {
+    padding: 12px 18px;
+    background: #b58b43;
+    color: #101816;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+footer {
+    text-align:center;
+    padding:20px;
+    color:#b5a88e;
+}
+</style>
+</head>
+<body>
+<header>
+<a href="index.html">✦ PURANIC WIKI</a>
+<script>
+function searchDeities() {
+    let value = document.getElementById("searchInput")
+                 .value.toLowerCase();
+    let cards = document.querySelectorAll(".card");
+    cards.forEach(card => {
+        let name = card.innerText.toLowerCase();
+        card.style.display = name.includes(value)
+            ? "block" : "none";
+    });
+}
+</script>
+</header>
+<div class="banner">
+<div class="search">
+<input type="text" id="searchInput"
+placeholder="Search Navagraha...">
+<button onclick="searchDeities()">Search</button>
+</div>
+<h1>Navagraha</h1>
+<p>The Nine Planetary Deities</p>
+</div>
+<div class="container">
+<div class="grid">
+<div class="card">
+<img src="Adityas/SuryaDeva/images/surya.png">
+<a href="Adityas/SuryaDeva/surya.html">
+<h3>Surya Deva</h3>
+</a>
+</div>
+<div class="card">
+<img src="images/chandra.png">
+<a href="chandra.html">
+<h3>Chandra Deva</h3>
+</a>
+</div>
+<div class="card">
+<img src="images/mangala.png">
+<a href="mangala.html">
+<h3>Mangala Deva</h3>
+</a>
+</div>
+<div class="card">
+<img src="images/budha.png">
+<a href="budha.html">
+<h3>Budha Deva</h3>
+</a>
+</div>
+<div class="card">
+<img src="images/guru.png">
+<a href="guru.html">
+<h3>Guru Brihaspati</h3>
+</a>
+</div>
+<div class="card">
+<img src="images/shukra.png">
+<a href="shukra.html">
+<h3>Guru Shukracharya</h3>
+</a>
+</div>
+<div class="card">
+<img src="Adityas/SuryaDeva/images/shani.png">
+<a href="Adityas/SuryaDeva/shani.html">
+<h3>Shani Deva</h3>
+</a>
+</div>
+<div class="card">
+<img src="images/rahu.png">
+<a href="rahu.html">
+<h3>Rahu Danava</h3>
+</a>
+</div>
+<div class="card">
+<img src="images/ketu.png">
+<a href="ketu.html">
+<h3>Ketu Danava</h3>
+</a>
+</div>
+</div>
+</div>
+<footer>Puranic Encyclopedia © 
+<span id="year"></span>
+</footer>
+<script> document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
