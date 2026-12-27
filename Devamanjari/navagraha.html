@@ -35,42 +35,54 @@ header a {
 }
 .container {padding:20px;}
 .grid {
-    display:grid;
-    grid-template-columns:repeat(2,1fr);
-    gap:18px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
     width: 100%;
+    align-items: stretch;
 }
 @media (min-width: 768px) {
     .grid {
-        grid-template-columns: repeat(4, 1fr);
+        grid-template-columns: repeat(4, minmax(0, 1fr));
         gap: 22px;
-        width: 100%;
     }
 }
 .card {
-    background:#202b27;
-    border:1px solid #80683e;
-    border-radius:8px;
-    padding:10px;
-    text-align:center;
+    background: #202b27;
+    border: 1px solid #80683e;
+    border-radius: 8px;
+    padding: 8px;
+    text-align: center;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow: hidden;
 }
 .card img {
-    width: 100%;
-    height: 220px;
-    object-fit: contain;
-    object-position: center center;
     display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+    object-position: center;
     margin: 0 auto;
 }
-@media (max-width: 767px) {
+@media (min-width: 768px) {
     .card img {
-        height: 170px;
+        height: 220px;
     }
 }
 .card a {
-    color:#efd18b;
-    text-decoration:none;
-    font-size:17px;
+    display: block;
+    color: #efd18b;
+    text-decoration: none;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+.card h3 {
+    font-size: 15px;
+    line-height: 1.3;
+    margin: 10px 0 5px;
+    font-weight: normal;
 }
 .search {
     display: flex;
