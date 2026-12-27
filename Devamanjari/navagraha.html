@@ -39,6 +39,12 @@ header a {
     grid-template-columns:repeat(2,1fr);
     gap:18px;
 }
+@media (min-width: 768px) {
+    .grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 22px;
+    }
+}
 .card {
     background:#202b27;
     border:1px solid #80683e;
@@ -47,10 +53,17 @@ header a {
     text-align:center;
 }
 .card img {
-    width:100%;
-    height:170px;
-    object-fit:cover;
-    border-radius:5px;
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 5px;
+    display: block;
+}
+@media (max-width: 767px) {
+    .card img {
+        height: 170px;
+    }
 }
 .card a {
     color:#efd18b;
